@@ -1,11 +1,18 @@
-# 中间产物目录
-temp/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-
-# 系统文件
-Thumbs.db
+# macOS
 .DS_Store
+
+# 每个用户自己的运行状态（由 skill-init 生成）
+.skill-state.json
+
+# 每天的工作产出
+workspace/day-*/
+
+# 生成的报告
+/reports/*
+!/reports/.gitkeep
+
+# Node
+node_modules/
+
+# Windows
+Thumbs.db
